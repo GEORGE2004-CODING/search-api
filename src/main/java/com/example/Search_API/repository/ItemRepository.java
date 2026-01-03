@@ -1,4 +1,4 @@
-package com.example.Search_API.specification;
+package com.example.Search_API.repository;
 
 import com.example.Search_API.model.Item;
 import org.springframework.data.jpa.repository.JpaRepository;
