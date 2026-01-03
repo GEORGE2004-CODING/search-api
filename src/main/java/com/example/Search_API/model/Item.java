@@ -23,7 +23,7 @@ public class Item {
     private BigDecimal price;
 
     @Column(nullable = false)
-    private String category;
+    private Category category;
 
     @CreationTimestamp
     private LocalDateTime createdAt;
